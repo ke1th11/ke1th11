@@ -32,7 +32,7 @@ SQL Server analysis of football data: data loading, validation and cleaning, fol
 ### [Parallel Optimization of a Particle-in-Cell (PIC) Simulation](https://github.com/ke1th11/PP_PIC)
 Parallelization of a PIC plasma simulation on CPU and GPU using **OpenMP, MPI and CUDA**, including performance and scalability evaluation in a parallel computing environment.
 
-[Sorting Algorithms Benchmark](https://github.com/ke1th11/sorting-algorithms-benchmark)
+### [Sorting Algorithms Benchmark](https://github.com/ke1th11/sorting-algorithms-benchmark)
 Python benchmark of six sorting algorithms (Bubble, Insertion, Shell, Quick, Merge and Timsort): running times measured from 100 to 1M elements, empirical complexity estimated with power-law fits, and the effect of input order, with correctness tests and reproducible figures. *(Python · NumPy · pandas · Matplotlib)*
 
 ---
